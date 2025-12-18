@@ -1,0 +1,255 @@
+/* BizKimmiz.css */
+.biz-kimmiz-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  color: #2d3748;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  min-height: 100vh;
+}
+
+.biz-kimmiz-header {
+  text-align: center;
+  margin-bottom: 50px;
+  padding-bottom: 25px;
+  border-bottom: 3px solid #2563eb;
+  position: relative;
+}
+
+.biz-kimmiz-header h1 {
+  font-size: 3rem;
+  color: #1e3a8a;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin: 0;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.biz-kimmiz-header::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 5px;
+  background-color: #3b82f6;
+  border-radius: 2px;
+}
+
+.company-title {
+  text-align: center;
+  margin-bottom: 60px;
+  padding: 30px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.company-title h2 {
+  font-size: 2.5rem;
+  color: #1e40af;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.company-name {
+  color: #3b82f6;
+  font-weight: 800;
+}
+
+.tagline {
+  font-size: 1.5rem;
+  color: #4b5563;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.sub-tagline {
+  font-size: 1.2rem;
+  color: #6b7280;
+  font-style: italic;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.mission-statement {
+  display: flex;
+  align-items: flex-start;
+  background: linear-gradient(to right, #1e40af, #3b82f6);
+  color: white;
+  padding: 40px;
+  border-radius: 15px;
+  margin-bottom: 50px;
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+}
+
+.mission-icon {
+  font-size: 3rem;
+  margin-right: 25px;
+  font-weight: bold;
+  color: #bfdbfe;
+}
+
+.mission-content h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.mission-content p {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.benefits-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.benefit-card {
+  display: flex;
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-left: 5px solid #3b82f6;
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.benefit-icon {
+  font-size: 2.5rem;
+  color: #3b82f6;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+.benefit-content h4 {
+  font-size: 1.5rem;
+  color: #1e40af;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.benefit-content p {
+  font-size: 1.2rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.cta-section {
+  background-color: white;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-top: 8px solid #3b82f6;
+}
+
+.cta-content h3 {
+  font-size: 2.2rem;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.cta-content p {
+  font-size: 1.3rem;
+  color: #4b5563;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  line-height: 1.7;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.primary-btn, .secondary-btn {
+  padding: 16px 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.primary-btn {
+  background: linear-gradient(to right, #1e40af, #3b82f6);
+  color: white;
+  box-shadow: 0 5px 15px rgba(59, 130, 246, 0.4);
+}
+
+.primary-btn:hover {
+  background: linear-gradient(to right, #1e3a8a, #2563eb);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.5);
+}
+
+.secondary-btn {
+  background-color: white;
+  color: #3b82f6;
+  border: 2px solid #3b82f6;
+}
+
+.secondary-btn:hover {
+  background-color: #3b82f6;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Responsive dizayn */
+@media (max-width: 768px) {
+  .biz-kimmiz-header h1 {
+    font-size: 2.2rem;
+  }
+  
+  .company-title h2 {
+    font-size: 2rem;
+  }
+  
+  .mission-statement {
+    flex-direction: column;
+    padding: 30px;
+  }
+  
+  .mission-icon {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  
+  .benefits-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .cta-section {
+    padding: 30px 20px;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .primary-btn, .secondary-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}

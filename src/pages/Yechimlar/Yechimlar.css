@@ -1,0 +1,71 @@
+.problems {
+  padding: 80px 20px;
+  background: #f7f7f7;
+}
+
+.problems-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.problems h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #444;
+}
+
+.problems .line {
+  display: block;
+  width: 50px;
+  height: 4px;
+  background: #1e3a8a;
+  margin: 12px auto 50px;
+}
+
+.problems-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.problem-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.problem-card h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.problem-card ul {
+  list-style: disc;
+  padding-left: 18px;
+  flex-grow: 1;
+}
+
+.problem-card ul li {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.problem-card button {
+  align-self: flex-start;
+  margin-top: 20px;
+  padding: 8px 22px;
+  border: none;
+  border-radius: 20px;
+  background: #1e3a8a;
+  color: #fff;
+  cursor: pointer;
+}
+
+.problem-card button:hover {
+  background: #16306a;
+}
